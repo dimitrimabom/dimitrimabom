@@ -1,35 +1,33 @@
-# 👋 Hi, I'm Dimitri Mabom
+# 👋 Hey, I'm Dimitri Mabom
  
-### Developer at the crossroads of telecom, data and the web
+### 📡 Telecom by day · 💻 Code by night · 🎌 Anime whenever possible
  
-I'm a **Front Office Engineer Team Leader for MTN Cameroon** at **AFRO Engineering Cameroon**.
-I build tools that turn repetitive work into a few clicks, from network outage
-reporting to web and desktop apps. I also run **Altplus** with friends.
+I'm a **Front Office Engineer Team Leader for MTN Cameroon** at **AFRO Engineering Cameroon**, and I also run **Altplus** with friends.
+My rule is simple: **if I have to do it twice, it deserves a tool.**
  
-## 🔭 What I do
+## 🚀 What I've Built
  
-- **Data tools:** Python desktop apps to process and report on network outage data
-- **Web:** responsive interfaces with React, Next.js and Tailwind CSS
-- **Desktop utilities:** small apps that solve everyday developer problems
-- **Design:** logos and visual identities
+| Project | What it does | Built with |
+| ------- | ------------ | ---------- |
+| ⏱️ **[BgWatch](https://github.com/dimitrimabom/BgWatch)** | Answers *"is it stuck or just slow?"*: a Windows tray app showing progress and time left for your terminal tasks | C# · .NET |
  
-## 📂 Featured projects
+## 🛠️ My Toolbox
  
-- **[BgWatch](https://github.com/dimitrimabom/BgWatch):** Windows tray app that shows what's running in your terminals and Claude Code, with progress and time left
-- **[Portfolio](https://dimitri.altplus.dev):** my work and personal projects
-- **[Kit-Starter](https://github.com/dimitrimabom/kit-starter):** Vite + React + Tailwind CSS + ESLint starter
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat&logo=next.js)
+![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-00758F?style=flat&logo=mysql&logoColor=white)
  
-## 🛠️ Stack
+## 🍿 Off the Keyboard
  
-**Languages:** TypeScript · JavaScript · Python · C#  
-**Front-end:** React · Next.js · Tailwind CSS  
-**Data:** MySQL
+Anime, manga and sci-fi. I also make [videos](https://youtube.com/@dimitrimabom) where tech meets pop culture.
  
-## 🎌 Off the keyboard
+## 📫 Say Hi
  
-Anime, manga, sci-fi, and tech meets pop culture on [my YouTube channel](https://youtube.com/@dimitrimabom).
- 
-## 📫 Connect
- 
-[LinkedIn](https://linkedin.com/in/dimitri-mabom) · [X](https://x.com/dimitrimabom) · [YouTube](https://www.youtube.com/@dimitrimabom) · [Instagram](https://instagram.com/dimitrimabom) · [Facebook](https://www.facebook.com/dimitrimabom)
+[Portfolio](https://dimitri.altplus.dev) · [LinkedIn](https://linkedin.com/in/dimitri-mabom) · [X](https://x.com/dimitrimabom) · [YouTube](https://www.youtube.com/@dimitrimabom) · [Instagram](https://instagram.com/dimitrimabom) · [Facebook](https://www.facebook.com/dimitrimabom)
  
