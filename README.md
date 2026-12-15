@@ -9,8 +9,8 @@ My rule is simple: **if I have to do it twice, it deserves a tool.**
  
 | Project | What it does | Built with |
 | ------- | ------------ | ---------- |
-| ⏱️ **[BgWatch](https://github.com/dimitrimabom/BgWatch)** | Answers *"is it stuck or just slow?"*: a Windows tray app showing progress and time left for your terminal tasks | C# · .NET |
-| 🛠️ **[e-FME](https://github.com/dimitrimabom/e-fme-backend)** | Preventive maintenance management API: sites, equipment, tasks, alerts and reports | PHP · MySQL |
+| **[BgWatch](https://github.com/dimitrimabom/BgWatch)** | Answers *"is it stuck or just slow?"*: a Windows tray app showing progress and time left for your terminal tasks | C# · .NET |
+| **[e-FME](https://github.com/dimitrimabom/e-fme-backend)** | Preventive maintenance management API: sites, equipment, tasks, alerts and reports | PHP · MySQL |
  
 ## 🛠️ My Toolbox
  
