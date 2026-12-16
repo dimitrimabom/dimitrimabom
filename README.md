@@ -10,7 +10,8 @@ My rule is simple: **if I have to do it twice, it deserves a tool.**
 | Project | What it does | Built with |
 | ------- | ------------ | ---------- |
 | **[BgWatch](https://github.com/dimitrimabom/BgWatch)** | Answers *"is it stuck or just slow?"*: a Windows tray app showing progress and time left for your terminal tasks | C# · .NET |
-| **[e-FME](https://github.com/dimitrimabom/e-fme-backend)** | Preventive maintenance management API: sites, equipment, tasks, alerts and reports | PHP · MySQL |
+| **[Save Status](https://github.com/dimitrimabom/save-status)** | View and save your WhatsApp and WhatsApp Business statuses straight to the gallery | Flutter · Android |
+| **[StayOn](https://github.com/dimitrimabom/stayon)** | Keeps your Android screen awake, with a Quick Settings tile and timers. Handy for testing apps on a real phone | Android · Java |
  
 ## 🛠️ My Toolbox
  
