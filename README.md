@@ -12,6 +12,13 @@ My rule is simple: **if I have to do it twice, it deserves a tool.**
 | **[BgWatch](https://github.com/dimitrimabom/BgWatch)** | Answers *"is it stuck or just slow?"*: a Windows tray app showing progress and time left for your terminal tasks | C# · .NET |
 | **[Save Status](https://github.com/dimitrimabom/save-status)** | View and save your WhatsApp and WhatsApp Business statuses straight to the gallery | Flutter · Android |
 | **[StayOn](https://github.com/dimitrimabom/stayon)** | Keeps your Android screen awake, with a Quick Settings tile and timers. Handy for testing apps on a real phone | Android · Java |
+| **[kit-starter](https://github.com/dimitrimabom/kit-starter)** | A CLI that scaffolds a Vite + React project (JS or TS) in one command | Node.js · CLI |
+| **[EzPrompt](https://github.com/dimitrimabom/ezprompt)** ([live](https://ezprompt.onrender.com)) | Create, organise and reuse your AI prompt templates | Next.js · TypeScript |
+| **[Transcribe App](https://github.com/dimitrimabom/transcribe-app)** | Audio transcription with Whisper, plus its [Node.js API](https://github.com/dimitrimabom/transcribe-app-backend) | Next.js · Node.js |
+| **[Billora](https://github.com/dimitrimabom/Billora)** · **[Kreno](https://github.com/dimitrimabom/Kreno)** | An invoicing app and a meeting-room booking app | Next.js · Prisma |
+| **[Favicon Maker](https://github.com/dimitrimabom/Favicon-Maker)** | Turns one image into a full favicon pack | JavaScript |
+
+*Also in the works, in private: **FO Toolbox**, a Windows desktop app for telecom NOC operations (alarm analysis and Excel reports), and **PharmaGeo**, a delivery app for pharmacies.*
  
 ## 🛠️ My Toolbox
  
