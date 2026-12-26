@@ -5,18 +5,49 @@
 I'm a **Front Office Engineer Team Leader for MTN Cameroon** at **AFRO Engineering Cameroon**, and I also run **Altplus** with friends.
 My rule is simple: **if I have to do it twice, it deserves a tool.**
  
-## 🚀 What I've Built
- 
+## ⭐ Featured
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dimitrimabom/RLC"><img src="https://raw.githubusercontent.com/dimitrimabom/RLC/HEAD/brand/banner.png" alt="RLC" width="100%"></a>
+<h3><a href="https://github.com/dimitrimabom/RLC">RLC</a></h3>
+<p>A modern, open source media player for Windows and Linux, in English and French.</p>
+<p><sub>Rust · Slint · libVLC</sub></p>
+<p><a href="https://github.com/dimitrimabom/RLC/releases/latest"><b>Download</b></a> · <a href="https://dimitrimabom.github.io/RLC/">Website</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dimitrimabom/Rango"><img src="https://raw.githubusercontent.com/dimitrimabom/Rango/HEAD/brand/banniere.png" alt="Rango" width="100%"></a>
+<h3><a href="https://github.com/dimitrimabom/Rango">Rango</a></h3>
+<p>Shows what fills your Windows PC, cleans it, removes duplicates and tidies files. Free, interface in French.</p>
+<p><sub>Windows · Rust · Slint</sub></p>
+<p><a href="https://github.com/dimitrimabom/Rango/releases/latest"><b>Download</b></a> · <a href="https://dimitrimabom.github.io/Rango/?lang=en">Website</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dimitrimabom/BgWatch"><img src="https://raw.githubusercontent.com/dimitrimabom/BgWatch/HEAD/docs/img/og.png" alt="BgWatch" width="100%"></a>
+<h3><a href="https://github.com/dimitrimabom/BgWatch">BgWatch</a></h3>
+<p><i>Is it stuck or just slow?</i> Progress of your terminal and Claude Code tasks, right from the Windows taskbar.</p>
+<p><sub>C# · .NET</sub></p>
+<p><a href="https://github.com/dimitrimabom/BgWatch/releases/latest"><b>Download</b></a> · <a href="https://bgwatch.vercel.app/">Website</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dimitrimabom/save-status"><img src="https://raw.githubusercontent.com/dimitrimabom/save-status/HEAD/.github/readme/banner.jpg" alt="Save Status" width="100%"></a>
+<h3><a href="https://github.com/dimitrimabom/save-status">Save Status</a></h3>
+<p>View and save WhatsApp and WhatsApp Business statuses straight to your gallery. By Altplus.</p>
+<p><sub>Flutter · Android</sub></p>
+<p><a href="https://github.com/dimitrimabom/save-status/releases/latest"><b>Download</b></a></p>
+</td>
+</tr>
+</table>
+
+## 🧰 More Projects
+
 | Project | What it does | Built with |
 | ------- | ------------ | ---------- |
-| **[BgWatch](https://github.com/dimitrimabom/BgWatch)** | Answers *"is it stuck or just slow?"*: a Windows tray app showing progress and time left for your terminal tasks | C# · .NET |
-| **[Save Status](https://github.com/dimitrimabom/save-status)** | View and save your WhatsApp and WhatsApp Business statuses straight to the gallery | Flutter · Android |
 | **[StayOn](https://github.com/dimitrimabom/stayon)** | Keeps your Android screen awake, with a Quick Settings tile and timers. Handy for testing apps on a real phone | Android · Java |
 | **[kit-starter](https://github.com/dimitrimabom/kit-starter)** | A CLI that scaffolds a Vite + React project (JS or TS) in one command | Node.js · CLI |
-| **[EzPrompt](https://github.com/dimitrimabom/ezprompt)** ([live](https://ezprompt.onrender.com)) | Create, organise and reuse your AI prompt templates | Next.js · TypeScript |
-| **[Transcribe App](https://github.com/dimitrimabom/transcribe-app)** | Audio transcription with Whisper, plus its [Node.js API](https://github.com/dimitrimabom/transcribe-app-backend) | Next.js · Node.js |
-| **[Billora](https://github.com/dimitrimabom/Billora)** · **[Kreno](https://github.com/dimitrimabom/Kreno)** | An invoicing app and a meeting-room booking app | Next.js · Prisma |
-| **[Favicon Maker](https://github.com/dimitrimabom/Favicon-Maker)** | Turns one image into a full favicon pack | JavaScript |
 
 *Also in the works, in private: **FO Toolbox**, a Windows desktop app for telecom NOC operations (alarm analysis and Excel reports), and **PharmaGeo**, a delivery app for pharmacies.*
  
@@ -25,6 +56,8 @@ My rule is simple: **if I have to do it twice, it deserves a tool.**
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat&logo=next.js)
