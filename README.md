@@ -47,7 +47,7 @@ My rule is simple: **if I have to do it twice, it deserves a tool.**
 | Project | What it does | Built with |
 | ------- | ------------ | ---------- |
 | **[StayOn](https://github.com/dimitrimabom/stayon)** | Keeps your Android screen awake, with a Quick Settings tile and timers. Handy for testing apps on a real phone | Android · Java |
-| **[kit-starter](https://github.com/dimitrimabom/kit-starter)** | A CLI that scaffolds a Vite + React project (JS or TS) in one command | Node.js · CLI |
+| **[kit‑starter](https://github.com/dimitrimabom/kit-starter)** | A CLI that scaffolds a Vite + React project (JS or TS) in one command | Node.js · CLI |
 
 *Also in the works, in private: **FO Toolbox**, a Windows desktop app for telecom NOC operations (alarm analysis and Excel reports), and **PharmaGeo**, a delivery app for pharmacies.*
  
