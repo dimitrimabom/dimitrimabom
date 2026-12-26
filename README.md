@@ -1,11 +1,11 @@
-# 👋 Hey, I'm Dimitri Mabom
+# Hey, I'm Dimitri Mabom
  
-### 📡 Telecom by day · 💻 Code by night · 🎌 Anime whenever possible
+### Telecom by day · Code by night · Anime whenever possible
  
 I'm a **Front Office Engineer Team Leader for MTN Cameroon** at **AFRO Engineering Cameroon**, and I also run **Altplus** with friends.
 My rule is simple: **if I have to do it twice, it deserves a tool.**
  
-## ⭐ Featured
+## Featured
 
 <table>
 <tr>
@@ -42,7 +42,7 @@ My rule is simple: **if I have to do it twice, it deserves a tool.**
 </tr>
 </table>
 
-## 🧰 More Projects
+## More Projects
 
 | Project | What it does | Built with |
 | ------- | ------------ | ---------- |
@@ -51,7 +51,7 @@ My rule is simple: **if I have to do it twice, it deserves a tool.**
 
 *Also in the works, in private: **FO Toolbox**, a Windows desktop app for telecom NOC operations (alarm analysis and Excel reports), and **PharmaGeo**, a delivery app for pharmacies.*
  
-## 🛠️ My Toolbox
+## My Toolbox
  
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -65,11 +65,11 @@ My rule is simple: **if I have to do it twice, it deserves a tool.**
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-00758F?style=flat&logo=mysql&logoColor=white)
  
-## 🍿 Off the Keyboard
+## Off the Keyboard
  
 Anime, manga and sci-fi. I also make [videos](https://youtube.com/@dimitrimabom) where tech meets pop culture.
  
-## 📫 Say Hi
+## Say Hi
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNC41IiByeT0iMTAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjwvc3ZnPg%3D%3D)](https://dimitri.altplus.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://linkedin.com/in/dimitri-mabom)
